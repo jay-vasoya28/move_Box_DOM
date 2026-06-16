@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 62.5%;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background-color: #222;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+main{
+    height: 70%;
+    width: 80%;
+    border: 2px solid white;
+    border-radius: 1.5rem;
+    padding: 1rem;
+    position: relative;
+}
+
+main .box{
+    position: absolute;
+    height: 6vh;
+    width: 6vh;
+    background-color: red;
+    border-radius: 1rem;
+    top: 0;
+    left: 0;
+    cursor: pointer;
+}
+
+.top{
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.top h2{
+    font-size: 3rem;
+    color: white;
+    font-weight: 500;
+}
+
+.top h2 span{
+    font-size: 3rem;
+    font-weight: 500;
+}
+
+.top div{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.top div i{
+    font-size: 2.5rem;
+    color: yellow;
+}
+
+.bottom button{
+    padding: 1rem 4rem;
+    font-size: 2.5rem;
+    border-radius: 3rem;
+    border: none;
+    cursor: pointer;
+}
+
+#overlay{
+    display: none;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.747);
+    flex-direction: column;
+    gap: 2rem;
+    align-items: center;
+    justify-content: center;
+    top: 0;
+}
+
+#overlay h1{
+    font-size: clamp(5rem,5vw,10rem);
+    text-align: center;
+    text-transform: uppercase;
+    color: white;
+    font-weight: 600;
+}
+
+#overlay div{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    text-align: center;
+}
+
+#overlay div h2{
+    font-size: clamp(2.5rem,2.5vw,5rem);
+    text-transform: uppercase;
+    color: white;
+    font-weight: 500;
+}
+
+#overlay div h2 span{
+    font-size: clamp(2.5rem,2.5vw,5rem);
+}
+
+#overlay div i{
+    font-size: clamp(2.3rem,2.5vw,4.5rem);
+    color: yellow;
+}
+
+@media (max-width: 648px) {
+    .top h2{
+        font-size: 2.5rem;
+    }
+
+    .top h2 span{
+        font-size: 2.5rem;
+    }
+
+    .top div i{
+        font-size: 2rem;
+    }
+}
